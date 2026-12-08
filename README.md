@@ -76,3 +76,7 @@ git push origin v0.1.0
 ```
 
 A release é publicada automaticamente com o asset `pdf_to_text-windows-x86_64.exe`.
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE) para mais detalhes.

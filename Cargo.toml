@@ -2,6 +2,9 @@
 name = "pdf_to_text"
 version = "0.1.0"
 edition = "2024"
+description = "CLI em Rust para extrair texto de arquivos PDF"
+license = "MIT"
+repository = "https://github.com/eduardocodigo0/pdf_to_text"
 
 [dependencies]
 pdf-extract = "0.12.1"
