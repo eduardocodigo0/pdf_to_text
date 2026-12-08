@@ -1,0 +1,8 @@
+[package]
+name = "pdf_to_text"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pdf-extract = "0.12.1"
+clap = { version = "4.6.10", features = ["derive"] }

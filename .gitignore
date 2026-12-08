@@ -1,0 +1,13 @@
+/target
+/dist
+
+# IDE
+/.idea/
+
+# Arquivos de teste
+*.pdf
+
+# Sistema
+.DS_Store
+Thumbs.db
+
